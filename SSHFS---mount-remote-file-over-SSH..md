@@ -11,6 +11,7 @@ Mount remote file at local.
 sudo apt-get install sshfs
 
 ### On Windows
+https://github.com/dokan-dev/dokany/releases/download/0.7.3-RC/DokanInstall_0.7.3-RC.exe
 https://win-sshfs.googlecode.com/files/win-sshfs-0.0.1.5-setup.exe
 
 # Usage
